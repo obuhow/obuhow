@@ -18,33 +18,6 @@
 
 ## Главные проекты
 
-### [TicTacToeWebGame](https://github.com/obuhow/TicTacToeWebGame) — Крестики-нолики онлайн, учебный проект
-
-- Полноценный backend-проект для портфолио Java-разработчика: REST API, БД, авторизация, CI/CD, документация.
-
-**Пишу весь код самостоятельно, использую LLM только для ревью и помощи в документировании.**
-
-**Ссылки:**
-- 🚀 Live demo: [http://tictactoe.obuhov.pro](http://tictactoe.obuhov.pro)
-- Swagger UI: [http://tictactoe.obuhov.pro:8081/swagger-ui/index.html](http://tictactoe.obuhov.pro:8081/swagger-ui/index.html)
-- Текущий релиз: **1.0** · следующий: **1.1**
-
-<details>
-<summary><b>Подробнее</b></summary>
-
-**Что внутри:**
-- **Одиночный режим** — игрок против компьютера (алгоритм **минимакс**)
-- **Многопользовательский режим** — два игрока по очереди
-- **Регистрация и аутентификация** — Spring Security, Basic Auth, кастомный фильтр
-- **PostgreSQL** через Spring Data JPA (Hibernate)
-- **Swagger UI** — интерактивная документация API
-- **Docker** + **GitHub Actions** — CI/CD с автодеплоем на Cloud.ru
-</details>
-
-**Стек:** `Java 21` · `Spring Boot 3.1.5` · `Gradle 8.5` · `Vue 3 (Vite)` · `PostgreSQL 14` · `Springdoc OpenAPI` · `Docker` · `GHCR` · `GitHub Actions` · `Cloud.ru`
-
----
-
 ### [MyAndroidDAW](https://github.com/obuhow/MyAndroidDAW) — приложение для записи и сведения музыки на Android
 
 - Код пишут LLM-агенты, я управляю разработкой, тестированием и релизами.
@@ -74,6 +47,34 @@
 
 
 ---
+
+### [TicTacToeWebGame](https://github.com/obuhow/TicTacToeWebGame) — Крестики-нолики онлайн, учебный проект
+
+- Полноценный backend-проект для портфолио Java-разработчика: REST API, БД, авторизация, CI/CD, документация.
+
+**Пишу весь код самостоятельно, использую LLM только для ревью и помощи в документировании.**
+
+**Ссылки:**
+- 🚀 Live demo: [http://tictactoe.obuhov.pro](http://tictactoe.obuhov.pro)
+- Swagger UI: [http://tictactoe.obuhov.pro:8081/swagger-ui/index.html](http://tictactoe.obuhov.pro:8081/swagger-ui/index.html)
+- Текущий релиз: **1.0** · следующий: **1.1**
+
+<details>
+<summary><b>Подробнее</b></summary>
+
+**Что внутри:**
+- **Одиночный режим** — игрок против компьютера (алгоритм **минимакс**)
+- **Многопользовательский режим** — два игрока по очереди
+- **Регистрация и аутентификация** — Spring Security, Basic Auth, кастомный фильтр
+- **PostgreSQL** через Spring Data JPA (Hibernate)
+- **Swagger UI** — интерактивная документация API
+- **Docker** + **GitHub Actions** — CI/CD с автодеплоем на Cloud.ru
+</details>
+
+**Стек:** `Java 21` · `Spring Boot 3.1.5` · `Gradle 8.5` · `Vue 3 (Vite)` · `PostgreSQL 14` · `Springdoc OpenAPI` · `Docker` · `GHCR` · `GitHub Actions` · `Cloud.ru`
+
+---
+
 
 ### [WolfsOwnLifeFramework](https://github.com/obuhow/WolfsOwnLifeFramework) — система управления свободным временем для предпринимателей, фрилансеров, художников, разработчиков
 
