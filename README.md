@@ -1,6 +1,6 @@
 - Привет, я Павел Обухов
-- Практикую QA & Java & AI-agents
-- Novosibirsk · [Telegram](https://t.me/obuhow) · [Email](mailto:p@obuhov.pro)
+- QA Engineer · Java · AI-assisted Development
+- Novosibirsk · [Telegram](https://t.me/obuhow)
 
 ---
 
@@ -13,7 +13,6 @@
 - Поднял **Docker + GitHub Actions** для автодеплоя собственных проектов
 
 Веду самостоятельную релизную разработку учебных и коммерческих проектов.
-
 
 ---
 
@@ -44,6 +43,34 @@
 
 **Стек:** `Java 21` · `Spring Boot 3.1.5` · `Gradle 8.5` · `Vue 3 (Vite)` · `PostgreSQL 14` · `Springdoc OpenAPI` · `Docker` · `GHCR` · `GitHub Actions` · `Cloud.ru`
 
+---
+
+### [MyAndroidDAW](https://github.com/obuhow/MyAndroidDAW) — приложение для записи и сведения музыки на Android
+
+- Код пишут LLM-агенты, я управляю разработкой, тестированием и релизами.
+- Использую проект как практику QA: автоматические тесты, CI/CD, отчёты Allure, тестирование на реальном планшете, чек-листы и приёмка релизов.
+
+**Ссылки:**
+- 📊 [Allure Report — онлайн-отчёты автотестов](https://obuhow.github.io/MyAndroidDAW/)
+- ✅ [GitHub Actions — сборка и автоматические проверки](https://github.com/obuhow/MyAndroidDAW/actions/workflows/ci.yml)
+- 📋 [Пример ручной приёмки релиза M4](https://github.com/obuhow/MyAndroidDAW/blob/main/docs/qa/runs/test-run-m4-go-no-go.md)
+- 📱 [Релизы приложения](https://github.com/obuhow/MyAndroidDAW/releases)
+
+**Стек:** `C++20` · `Kotlin` · `Jetpack Compose` · `GoogleTest` · `JUnit` · `CMake` · `Gradle` · `GitHub Actions` · `Allure`
+
+---
+
+### [SDD — Obuhow Edition](https://github.com/obuhow/sdd-obuhow) — мой шаблон для разработки с LLM-агентами
+- простой шаблон для SDD / агентской разработки,
+- скиллы для агентов,
+- инструменты автоматизации, созданные на опыте реальных проектов.
+
+**Ссылки:**
+- 📖 [Workflow — этапы разработки с примерами промптов](https://github.com/obuhow/sdd-obuhow#процесс-разработки)
+- 🤖 [AGENTS.md — пример инструкций для агентов](https://github.com/obuhow/sdd-obuhow/blob/main/starter/AGENTS.md)
+- 🎵 [MyAndroidDAW — пример применения SDD в большом проекте](https://github.com/obuhow/MyAndroidDAW/tree/main/docs/specs)
+
+**Инструменты:** `SDD` · `LLM-агенты` · `OpenCode` · `Git` · `GitHub Actions`
 
 
 ---
@@ -60,7 +87,7 @@
 <summary><b>Мои правила агентской разработки:</b></summary>
   
 - Разрабатываю по SDD (Spec-Driven Development) с применением скиллов grill-me, to-spec, to-tickets, implement, review
--  Для разработки арендую отдельный VPS, на который устанавливаю LLM-агентов для разработки. Это важно, чтобы на производительность процесса кодинга не влияли другие запущенные на машине приложения (как если это было бы на локальной машине разработчика)
+-  Для разработки арендую отдельный VPS, на который устанавливил LLM-агентов для разработки. Это важно, чтобы на производительность процесса кодинга не влияли другие запущенные на машине приложения (как если это было бы на локальной машине разработчика)
 - Разрабатываю на тех языках и с применением тех фреймворков, которые знаю, и на которых есть самостоятельный опыт - Java, JavaScript, bash
 - Размещаю ПО на своих серверах везде, где возможно, для минимизации зависимостей от внешних поставщиков услуг. Так вместо использования n8n, парсеров, ai-агентов по подписке, устанавливаю все эти приложения на своих серверах
 - Использую доступные бесплатно LLM (Nemotron Ultra, Gemini Flash, Hy3) для работы над приложением. Платные более мощные LLM подключаю, если бесплатная сеть не справляется, а также для ревью и рефакторинга (GPT 5.6 Luna - лидер по отношению цена/качество при оплате за трафик, Claude Opus - лидер цена/качество по подписке)
